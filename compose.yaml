@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: GPL-2.0-only
+# SQL DOOM port, 2026-12-27. See NOTICE.md for changes and original credits.
+services:
+  postgres:
+    image: postgres:17
+    restart: unless-stopped
+    env_file: ./app/.env
+    environment:
+      POSTGRES_DB: doom
+      POSTGRES_USER: doom
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./app/sql:/sql:ro
+      - ./wad:/assets:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "doom", "-d", "doom"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pgdata:
