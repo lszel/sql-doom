@@ -1,5 +1,9 @@
 # ![SQL DOOM](sql-doom.png)
 
+![PostgreSQL 17 4169E1](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white)
+![100% SQL orange](https://img.shields.io/badge/100%25-SQL-orange)
+![Output Terminal 8A2BE2](https://img.shields.io/badge/Output-Terminal-8A2BE2)
+
 **Pure SQL. Stock PostgreSQL. From raw WAD bytes to the last character on your terminal.**
 
 [Magyar változat](../README.md) · [Quick start](#quick-start) · [How it works](#how-it-works)
