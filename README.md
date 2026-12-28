@@ -71,19 +71,15 @@ A shareware E1M1 automatikus bejárása két nézetben, a rögzített játékál
 <tr><th>BLOCK</th><th>DITHER</th></tr>
 <tr>
 <td width="50%">
-<video controls preload="none" width="100%" poster="docs/media/block.jpg" src="docs/media/block.mp4">
-<a href="docs/media/block.mp4"><img src="docs/media/block.jpg" alt="BLOCK · E1M1 → E1M2"></a>
-</video>
+<a href="https://youtu.be/zN40wOrZass"><img src="docs/media/block.jpg" alt="BLOCK · E1M1 → E1M2"></a>
 </td>
 <td width="50%">
-<video controls preload="none" width="100%" poster="docs/media/dither.jpg" src="docs/media/dither.mp4">
-<a href="docs/media/dither.mp4"><img src="docs/media/dither.jpg" alt="DITHER · E1M1 → E1M2"></a>
-</video>
+<a href="https://youtu.be/_UMQZBaYwxA"><img src="docs/media/dither.jpg" alt="DITHER · E1M1 → E1M2"></a>
 </td>
 </tr>
 <tr>
-<td align="center"><a href="docs/media/block.mp4">▶ BLOCK · 1:54 · MP4</a></td>
-<td align="center"><a href="docs/media/dither.mp4">▶ DITHER · 1:54 · MP4</a></td>
+<td align="center"><a href="https://youtu.be/zN40wOrZass">▶ BLOCK · 1:54 · YouTube</a></td>
+<td align="center"><a href="https://youtu.be/_UMQZBaYwxA">▶ DITHER · 1:54 · YouTube</a></td>
 </tr>
 </table>
 

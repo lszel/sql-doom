@@ -71,19 +71,15 @@ Both modes replay the same automated shareware run with camera turns calculated 
 <tr><th>BLOCK</th><th>DITHER</th></tr>
 <tr>
 <td width="50%">
-<video controls preload="none" width="100%" poster="media/block.jpg" src="media/block.mp4">
-<a href="media/block.mp4"><img src="media/block.jpg" alt="BLOCK · E1M1 → E1M2"></a>
-</video>
+<a href="https://youtu.be/zN40wOrZass"><img src="media/block.jpg" alt="BLOCK · E1M1 → E1M2"></a>
 </td>
 <td width="50%">
-<video controls preload="none" width="100%" poster="media/dither.jpg" src="media/dither.mp4">
-<a href="media/dither.mp4"><img src="media/dither.jpg" alt="DITHER · E1M1 → E1M2"></a>
-</video>
+<a href="https://youtu.be/_UMQZBaYwxA"><img src="media/dither.jpg" alt="DITHER · E1M1 → E1M2"></a>
 </td>
 </tr>
 <tr>
-<td align="center"><a href="media/block.mp4">▶ BLOCK · 1:54 · MP4</a></td>
-<td align="center"><a href="media/dither.mp4">▶ DITHER · 1:54 · MP4</a></td>
+<td align="center"><a href="https://youtu.be/zN40wOrZass">▶ BLOCK · 1:54 · YouTube</a></td>
+<td align="center"><a href="https://youtu.be/_UMQZBaYwxA">▶ DITHER · 1:54 · YouTube</a></td>
 </tr>
 </table>
 

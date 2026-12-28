@@ -1,3 +1,5 @@
 .env
 *.[wW][aA][dD]
 /tests/
+/docs/media/block.mp4
+/docs/media/dither.mp4
