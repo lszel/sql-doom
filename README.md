@@ -4,7 +4,7 @@
 ![100% SQL orange](https://img.shields.io/badge/100%25-SQL-orange)
 ![Output Terminal 8A2BE2](https://img.shields.io/badge/Output-Terminal-8A2BE2)
 
-**Pure SQL. Stock PostgreSQL. From raw WAD bytes to the last character on your terminal.**
+**Tiszta SQL. Alap PostgreSQL. A WAD-fájl nyers bájtjaitól a terminálodon megjelenő utolsó karakterig.**
 
 [English version](docs/README.en.md) · [Gyorsindítás](#gyorsindítás) · [Hogyan működik?](#hogyan-működik)
 
