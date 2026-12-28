@@ -61,11 +61,13 @@ Those results happen to be a 3D first-person shooter.
 </tr>
 </table>
 
+The rightmost animation magnifies the centre of the DITHER frame.
+
 **What can I play?** You can finish E1M1 (Hangar) on normal difficulty with all 6 enemies, 3 secrets and 37 bonuses accounted for. E1M2 (Nuclear Plant) is a preview. The remaining levels, some of the original game mechanics, sound and music are still missing.
 
 ## Full playthroughs
 
-Both modes replay the same automated shareware run with camera turns calculated from recorded game states. The rightmost animation magnifies the centre of the DITHER frame. Follow the run from Hangar through the results screen (1:32) and episode map (1:44) to the first steps in Nuclear Plant (1:48).
+Both modes replay the same automated shareware run with camera turns calculated from recorded game states. Follow the run from Hangar through the results screen (1:32) and episode map (1:44) to the first steps in Nuclear Plant (1:48).
 
 <table>
 <tr><th>BLOCK</th><th>DITHER</th></tr>

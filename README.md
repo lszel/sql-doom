@@ -61,11 +61,13 @@ A lekérdezések eredménye történetesen egy 3D FPS.
 </tr>
 </table>
 
+A jobb szélső animáció a DITHER-kép közepét nagyítja ki.
+
 **Mi játszható?** Az E1M1 (Hangar) normál nehézségen végigjátszható mind a 6 ellenféllel, 3 titkos hellyel és 37 bónusszal. Az E1M2 (Nuclear Plant) előzetes. A többi pálya, az eredeti játéklogika egy része, a hang és a zene még hiányzik.
 
 ## Teljes végigjátszások
 
-A shareware E1M1 automatikus bejárása két nézetben, a rögzített játékállapotokból számított kamerafordulásokkal. A jobb szélső animáció a DITHER-kép közepét nagyítja ki. A Hangar után az eredmények (1:32), az epizódtérkép (1:44), majd a Nuclear Plant első lépései (1:48) következnek.
+A shareware E1M1 automatikus bejárása két nézetben, a rögzített játékállapotokból számított kamerafordulásokkal. A Hangar után az eredmények (1:32), az epizódtérkép (1:44), majd a Nuclear Plant első lépései (1:48) következnek.
 
 <table>
 <tr><th>BLOCK</th><th>DITHER</th></tr>
