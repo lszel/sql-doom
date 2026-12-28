@@ -71,15 +71,19 @@ A shareware E1M1 automatikus bejárása két nézetben, a rögzített játékál
 <tr><th>BLOCK</th><th>DITHER</th></tr>
 <tr>
 <td width="50%">
-<a href="https://youtu.be/zN40wOrZass"><img src="docs/media/block.jpg" alt="BLOCK · E1M1 → E1M2"></a>
+
+https://github.com/user-attachments/assets/ef976407-6d5a-4a24-8f92-1b103899ea28
+
 </td>
 <td width="50%">
-<a href="https://youtu.be/_UMQZBaYwxA"><img src="docs/media/dither.jpg" alt="DITHER · E1M1 → E1M2"></a>
+
+https://github.com/user-attachments/assets/71d0b3dc-063a-4544-ad00-5e9baa16c2df
+
 </td>
 </tr>
 <tr>
-<td align="center"><a href="https://youtu.be/zN40wOrZass">▶ BLOCK · 1:54 · YouTube</a></td>
-<td align="center"><a href="https://youtu.be/_UMQZBaYwxA">▶ DITHER · 1:54 · YouTube</a></td>
+<td align="center"><a href="https://youtu.be/zN40wOrZass">▶ BLOCK · 1:54 · YouTube (720p)</a></td>
+<td align="center"><a href="https://youtu.be/_UMQZBaYwxA">▶ DITHER · 1:54 · YouTube (720p)</a></td>
 </tr>
 </table>
 
